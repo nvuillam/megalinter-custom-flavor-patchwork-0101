@@ -1,0 +1,8 @@
+# MegaLinter configuration of the flavor repository itself
+---
+MEGALINTER_FLAVOR: all
+MEGALINTER_VERSION: beta
+
+# CKV_GHA_7 requires empty workflow_dispatch inputs, but the flavor builder
+# needs the megalinter-version and is-latest inputs
+REPOSITORY_CHECKOV_ARGUMENTS: "--skip-check CKV_GHA_7"
